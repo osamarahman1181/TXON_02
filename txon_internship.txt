@@ -1,0 +1,3 @@
+﻿TXON AI Engineer Internship: The beginner track runs for four weeks with one practical AI task assigned each week. Interns must upload each project to a separate public GitHub repository named TXON_01 through TXON_04.
+
+Submission Rules: After pushing code and a README.md file to GitHub, interns must record a short walkthrough video explaining the code flow and post it on LinkedIn tagging TXON.

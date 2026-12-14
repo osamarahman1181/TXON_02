@@ -1,0 +1,3 @@
+﻿SmartHome Hub X2: The SmartHome Hub X2 supports Wi-Fi 6, Zigbee, and Matter smart devices. It includes a 12-hour backup battery and operates between 0C and 45C.
+
+Warranty Coverage: Every SmartHome Hub X2 comes with a 2-year limited hardware warranty covering manufacturing defects, excluding water damage.
